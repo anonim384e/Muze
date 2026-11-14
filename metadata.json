@@ -1,0 +1,6 @@
+{
+  "name": "Boğaziçi Müzesi — Resmi Müze Portalı",
+  "description": "Boğaziçi Medeniyetler ve Çağdaş Sanat Müzesi resmi web portalı: online bilet, sergiler, dijital koleksiyon arşivi, 360° sanal tur, sesli rehber, ulaşım haritası ve eğitim programları.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
